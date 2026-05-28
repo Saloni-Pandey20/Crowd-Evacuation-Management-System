@@ -2,7 +2,6 @@
  * ============================================================
  *   SMART CROWD EVACUATION SYSTEM
  *   Advanced Shortest Path Evacuation with Dynamic Hazards
- *   B.Tech CSE - Phase 2 PBL Project
  * ============================================================
  *
  * Features:
